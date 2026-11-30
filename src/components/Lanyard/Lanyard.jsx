@@ -8,7 +8,7 @@ import { MeshLineGeometry, MeshLineMaterial } from 'meshline';
 import { Clone } from '@react-three/drei';
 
 // replace with your own imports, see the usage snippet for details
-const cardGLB = `${import.meta.env.BASE_URL}assets/minecard.glb`;
+const cardGLB = `${import.meta.env.BASE_URL}assets/Issra-pic.glb`;
 const lanyard = `${import.meta.env.BASE_URL}assets/lanyard.png`;
 
 import * as THREE from 'three';

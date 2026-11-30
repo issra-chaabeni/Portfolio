@@ -8,7 +8,7 @@ export default defineConfig(({ command }) => ({
   base: process.env.RENDER === "true"
     ? "/"
     : command === "build"
-      ? "/portofolio/"
+      ? "/My-Portfolio/"
       : "/",
   plugins: [react(), tailwindcss()],
 }))
