@@ -21,7 +21,7 @@ const Footer = () => {
 
         {/*Social media icons - centered on mobile*/}
         <div className="flex gap-3 order-2 md:order-none">
-          <a href="https://github.com/malyshka80"><i className="ri-github-fill ri-2x"></i></a>
+          <a href="https://github.com/issra-chaabeni"><i className="ri-github-fill ri-2x"></i></a>
           <a href="https://www.instagram.com/issra_chaabeni?igsh=cTRrZDc5NDU1OXlo"><i className="ri-instagram-fill ri-2x"></i></a>
           
         </div>

@@ -140,7 +140,9 @@ function Band({ maxSpeed = 50, minSpeed = 0 }) {
               );
             }}
           >
-            <Clone object={useGLTF(cardGLB).scene} />
+            <group rotation={[Math.PI / 2, 0, 0]}>
+              <Clone object={useGLTF(cardGLB).scene} />
+            </group>
           </group>
         </RigidBody>
       </group>
